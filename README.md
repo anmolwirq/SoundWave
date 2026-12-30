@@ -66,3 +66,7 @@ gradle :app:assembleRelease --no-daemon
 
 - [SoundWave Mobile Documentation](mobile/README.md)
 - [SoundWave TV Documentation](tv/README.md)
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).

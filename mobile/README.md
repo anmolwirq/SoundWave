@@ -5,8 +5,8 @@ Touch-first portrait Android app for **SoundWave**, built with Jetpack Compose a
 ## App Info
 
 - **App Name:** SoundWave
-- **Application ID:** `com.pulsecord.mobile`
-- **Version:** `2.4.0` (`versionCode = 27`)
+- **Application ID:** `com.soundwave.mobile`
+- **Version:** `1.0.0` (`versionCode = 1`)
 - **SDK:** `minSdk = 26`, `targetSdk = 35`, `compileSdk = 37`
 - **Orientation:** Portrait (`MainActivity`, `YtSignInActivity`)
 
@@ -21,7 +21,7 @@ Touch-first portrait Android app for **SoundWave**, built with Jetpack Compose a
 ## Source Layout
 
 ```text
-mobile/app/src/main/java/com/pulsecord/mobile/
+mobile/app/src/main/java/com/soundwave/mobile/
 ├── MainActivity.kt              # Edge-to-edge host, floating dock, mini-player, back stack
 ├── PulseCordApp.kt              # Application setup
 ├── YtSignInActivity.kt          # Portrait WebView sign-in flow

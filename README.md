@@ -6,8 +6,15 @@ A modern, ad-free Android music streaming suite built with **Jetpack Compose** a
 
 | Platform | Directory | Application ID | Version | Orientation | Highlights |
 | --- | --- | --- | --- | --- | --- |
-| **SoundWave Mobile** | [`mobile/`](mobile/) | `com.pulsecord.mobile` | `2.4.0` | Portrait | Liquid Glass dock, Home / Explore / Library / Search, floating mini-player, full-screen now playing, synced lyrics, queue & autoplay |
-| **SoundWave TV** | [`tv/`](tv/) | `com.pulsecord.tv` | `1.0.0` | Landscape (TV) | Android TV Leanback launcher support, D-pad navigation, artist pages, QR code phone config server, full-screen now playing |
+| **SoundWave Mobile** | [`mobile/`](mobile/) | `com.soundwave.mobile` | `1.0.0` | Portrait | Liquid Glass dock, Home / Explore / Library / Search, floating mini-player, full-screen now playing, synced lyrics, queue & autoplay |
+| **SoundWave TV** | [`tv/`](tv/) | `com.soundwave.tv` | `1.0.0` | Landscape (TV) | Android TV Leanback launcher support, D-pad navigation, artist pages, QR code phone config server, full-screen now playing |
+
+## Downloads
+
+Pre-built APKs for both **Mobile** and **Android TV** are available on the [Releases page](https://github.com/anmolwirq/SoundWave/releases/latest):
+
+- `SoundWave-Mobile-v1.0.0.apk` — Android phones & tablets (`com.soundwave.mobile`)
+- `SoundWave-TV-v1.0.0.apk` — Android TV & Leanback devices (`com.soundwave.tv`)
 
 ## Repository Structure
 

@@ -5,7 +5,7 @@ Landscape, D-pad/remote-first Android TV app for **SoundWave**, built with Jetpa
 ## App Info
 
 - **App Name:** SoundWave TV
-- **Application ID:** `com.pulsecord.tv`
+- **Application ID:** `com.soundwave.tv`
 - **Version:** `1.0.0` (`versionCode = 1`)
 - **SDK:** `minSdk = 26`, `targetSdk = 35`, `compileSdk = 37`
 - **Orientation:** Landscape (`LAUNCHER` + `LEANBACK_LAUNCHER`)
@@ -21,7 +21,7 @@ Landscape, D-pad/remote-first Android TV app for **SoundWave**, built with Jetpa
 ## Source Layout
 
 ```text
-tv/app/src/main/java/com/pulsecord/tv/
+tv/app/src/main/java/com/soundwave/tv/
 ├── MainActivity.kt              # Landscape Leanback host
 ├── PulseCordApp.kt              # Application setup
 ├── YtSignInActivity.kt          # Landscape WebView sign-in flow

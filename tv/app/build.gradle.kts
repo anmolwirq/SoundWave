@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.pulsecord.tv"
+    namespace = "com.soundwave.tv"
     compileSdk {
         version = release(37) {
             minorApiLevel = 2
@@ -13,7 +13,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.pulsecord.tv"
+        applicationId = "com.soundwave.tv"
         minSdk = 26
         targetSdk = 35
         versionCode = 1

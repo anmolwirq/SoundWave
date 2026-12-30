@@ -7,11 +7,11 @@
 -keepclasseswithmembers class kotlinx.serialization.json.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
--keep,includedescriptorclasses class com.pulsecord.tv.**$$serializer { *; }
--keepclassmembers class com.pulsecord.tv.** {
+-keep,includedescriptorclasses class com.soundwave.tv.**$$serializer { *; }
+-keepclassmembers class com.soundwave.tv.** {
     *** Companion;
 }
--keepclasseswithmembers class com.pulsecord.tv.** {
+-keepclasseswithmembers class com.soundwave.tv.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
 -dontwarn okhttp3.**

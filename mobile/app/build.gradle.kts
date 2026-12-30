@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.pulsecord.mobile"
+    namespace = "com.soundwave.mobile"
     compileSdk {
         version = release(37) {
             minorApiLevel = 2
@@ -13,11 +13,11 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.pulsecord.mobile"
+        applicationId = "com.soundwave.mobile"
         minSdk = 26
         targetSdk = 35
-        versionCode = 27
-        versionName = "2.4.0"
+        versionCode = 1
+        versionName = "1.0.0"
     }
 
     buildTypes {

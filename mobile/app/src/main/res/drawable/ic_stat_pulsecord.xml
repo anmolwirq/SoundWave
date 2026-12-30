@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Monochrome 6-bar waveform silhouette matching the redesigned PulseCord logo -->
+    <path android:fillColor="#FFFFFF" android:pathData="M2.2,9.8h2.0a0.8,0.8 0 0 1 0.8,0.8v2.8a0.8,0.8 0 0 1 -0.8,0.8H2.2a0.8,0.8 0 0 1 -0.8,-0.8v-2.8a0.8,0.8 0 0 1 0.8,-0.8z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M6.0,5.2h2.0a0.8,0.8 0 0 1 0.8,0.8v11.6a0.8,0.8 0 0 1 -0.8,0.8H6.0a0.8,0.8 0 0 1 -0.8,-0.8V6.0a0.8,0.8 0 0 1 0.8,-0.8z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M9.8,7.4h2.0a0.8,0.8 0 0 1 0.8,0.8v7.6a0.8,0.8 0 0 1 -0.8,0.8H9.8a0.8,0.8 0 0 1 -0.8,-0.8V8.2a0.8,0.8 0 0 1 0.8,-0.8z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M13.6,3.8h2.0a0.8,0.8 0 0 1 0.8,0.8v14.8a0.8,0.8 0 0 1 -0.8,0.8h-2.0a0.8,0.8 0 0 1 -0.8,-0.8V4.6a0.8,0.8 0 0 1 0.8,-0.8z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M17.4,8.6h2.0a0.8,0.8 0 0 1 0.8,0.8v5.2a0.8,0.8 0 0 1 -0.8,0.8h-2.0a0.8,0.8 0 0 1 -0.8,-0.8V9.4a0.8,0.8 0 0 1 0.8,-0.8z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M21.0,10.8h1.2a0.8,0.8 0 0 1 0.8,0.8v0.8a0.8,0.8 0 0 1 -0.8,0.8H21.0a0.8,0.8 0 0 1 -0.8,-0.8v-0.8a0.8,0.8 0 0 1 0.8,-0.8z" />
+</vector>
